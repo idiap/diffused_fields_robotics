@@ -96,3 +96,7 @@ All simulation data and plots from the paper can be generated using the scripts 
 This code is maintained by Cem Bilaloglu and licensed under the MIT License.
 
 Copyright (c) 2025 Idiap Research Institute - contact@idiap.ch
+
+## Acknowledgment
+
+This work was supported by the State Secretariat for Education, Research and Innovation in Switzerland and the European Commission's Horizon Europe Program through the INTELLIMAN project (https://intelliman-project.eu/, HORIZON-CL4-Digital-Emerging Grant 101070136) and the SESTOSENSO project (http://sestosenso.eu/, HORIZON-CL4-Digital-Emerging Grant 101070310).
